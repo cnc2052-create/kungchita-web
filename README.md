@@ -1,4 +1,4 @@
-# SO REAL official homepage (soreal-web)
+# Official brand homepage (kungchita-web)
 
 Public brand site. Separate from AI MUSIC STUDIO (the internal tool): no shared DB, no keys.
 Releases, artists and films come from the studio's read-only `GET {STUDIO_URL}/api/public/catalog`
