@@ -1,6 +1,6 @@
-# Official brand homepage (kungchita-web)
+# KOONGCHITA official homepage (kungchita-web)
 
-Public brand site. Separate from AI MUSIC STUDIO (the internal tool): no shared DB, no keys.
+Public site for 쿵치타 (KOONGCHITA ENTERTAINMENT). Separate from AI MUSIC STUDIO (the internal tool): no shared DB, no keys.
 Releases, artists and films come from the studio's read-only `GET {STUDIO_URL}/api/public/catalog`
 (owner-approved + rights-approved + non-test songs; full audio only after an actual release).
 

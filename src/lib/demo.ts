@@ -13,11 +13,11 @@ const r = (id: string, title: string, artist: string, slug: string, style: strin
 export const DEMO_CATALOG: Catalog = {
   source: "demo",
   releases: [
-    r("demo-1", "40대도 불안하구나", "SO REAL", "so-real", "Lo-fi Ballad", "11-20", true, "[Verse]\n출근길 버스 창에 비친 얼굴\n괜찮은 척하는 게 제일 익숙해\n\n[Chorus]\n마흔이 돼도 불안하구나\n어른이 되면 다 알 줄 알았는데"),
-    r("demo-2", "올라 올라 다 올라", "SO REAL", "so-real", "K-Hiphop", "11-12", true, "[Verse]\n월세도 올라 장바구니도 올라\n내 월급만 제자리 그대로\n\n[Chorus]\n올라 올라 다 올라\n나만 빼고 다 올라"),
-    r("demo-3", "인스타 그 안의 스타", "SO REAL", "so-real", "City Pop", "11-03", true, "[Verse]\n필터 세 번 거친 오늘의 나\n좋아요 숫자로 버틴 하루\n\n[Chorus]\n인스타 그 안의 스타\n화면 밖의 나는 누구야"),
-    r("demo-4", "퇴근은 내일의 출근", "SO REAL", "so-real", "Indie Rock", "11-28", false, "[Verse]\n불 꺼진 사무실 마지막 사람\n\n[Chorus]\n퇴근은 내일의 출근"),
+    r("demo-1", "40대도 불안하구나", "KOONGCHITA", "koongchita", "Lo-fi Ballad", "11-20", true, "[Verse]\n출근길 버스 창에 비친 얼굴\n괜찮은 척하는 게 제일 익숙해\n\n[Chorus]\n마흔이 돼도 불안하구나\n어른이 되면 다 알 줄 알았는데"),
+    r("demo-2", "올라 올라 다 올라", "KOONGCHITA", "koongchita", "K-Hiphop", "11-12", true, "[Verse]\n월세도 올라 장바구니도 올라\n내 월급만 제자리 그대로\n\n[Chorus]\n올라 올라 다 올라\n나만 빼고 다 올라"),
+    r("demo-3", "인스타 그 안의 스타", "KOONGCHITA", "koongchita", "City Pop", "11-03", true, "[Verse]\n필터 세 번 거친 오늘의 나\n좋아요 숫자로 버틴 하루\n\n[Chorus]\n인스타 그 안의 스타\n화면 밖의 나는 누구야"),
+    r("demo-4", "퇴근은 내일의 출근", "KOONGCHITA", "koongchita", "Indie Rock", "11-28", false, "[Verse]\n불 꺼진 사무실 마지막 사람\n\n[Chorus]\n퇴근은 내일의 출근"),
   ],
   films: [],
-  artists: [{ slug: "so-real", name: "SO REAL", color: "#DCFF39", genre: "Real-life Pop", image_url: null, release_ids: ["demo-1", "demo-2", "demo-3", "demo-4"] }],
+  artists: [{ slug: "koongchita", name: "KOONGCHITA", color: "#DCFF39", genre: "Real-life Pop", image_url: null, release_ids: ["demo-1", "demo-2", "demo-3", "demo-4"] }],
 };

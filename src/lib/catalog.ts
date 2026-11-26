@@ -44,7 +44,7 @@ export function sanitizeCatalog(raw: unknown): Omit<Catalog, "source"> {
     if (!str(x.id) || !str(x.title)) return [];
     const links = Object.fromEntries(Object.entries((x.store_links ?? {}) as Record<string, unknown>).filter(([, v]) => httpUrl(v)).map(([k, v]) => [k, v as string]));
     return [{
-      id: x.id as string, title: x.title as string, artist: str(x.artist) ?? BRAND.name, artist_slug: str(x.artist_slug) ?? "so-real",
+      id: x.id as string, title: x.title as string, artist: str(x.artist) ?? BRAND.name, artist_slug: str(x.artist_slug) ?? "artist",
       style: str(x.style), language: str(x.language), released: x.released === true && !!httpUrl(x.audio_url),
       released_at: str(x.released_at), approved_at: str(x.approved_at), duration_ms: typeof x.duration_ms === "number" ? x.duration_ms : null,
       lyrics: str(x.lyrics), audio_url: httpUrl(x.audio_url), cover_url: httpUrl(x.cover_url), store_links: links,

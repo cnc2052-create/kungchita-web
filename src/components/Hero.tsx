@@ -2,7 +2,7 @@ import { BRAND } from "@/lib/brand";
 import { PlayFirst } from "./PlayButton";
 import type { Release } from "@/lib/catalog";
 
-const HERO_MEDIA = process.env.HERO_MEDIA_URL; // optional SO REAL-owned still or loop (.mp4/.webm/.jpg)
+const HERO_MEDIA = process.env.HERO_MEDIA_URL; // optional brand-owned still or loop (.mp4/.webm/.jpg)
 
 export function Hero({ queue }: { queue: Release[] }) {
   const isVideo = HERO_MEDIA && /\.(mp4|webm)(\?|$)/i.test(HERO_MEDIA);
@@ -29,7 +29,7 @@ export function Hero({ queue }: { queue: Release[] }) {
       </div>
 
       <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-32 sm:px-6 sm:pb-24">
-        <p className="mb-6 text-xs font-medium tracking-[0.35em] text-gray">{BRAND.name} · {BRAND.nameKo}</p>
+        <p className="mb-6 text-xs font-medium tracking-[0.35em] text-gray">{BRAND.nameKo} · {BRAND.tagline}</p>
         <h1 className="font-display text-[clamp(56px,13vw,200px)] leading-[0.95] tracking-[0.005em]">
           <span className="block text-lime">{BRAND.heroLine1}</span>
           <span className="block text-paper">{BRAND.heroLine2}</span>

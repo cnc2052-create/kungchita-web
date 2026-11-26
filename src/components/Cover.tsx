@@ -7,7 +7,7 @@ const PALETTES = [
 
 function hash(s: string) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
 
-/** Real cover from the studio when there is one; otherwise a typographic SO REAL cover (no stock or third-party images). */
+/** Real cover from the studio when there is one; otherwise a typographic brand cover (no stock or third-party images). */
 export function Cover({ release, className = "", small = false }: { release: Pick<Release, "id" | "title" | "cover_url" | "artist">; className?: string; small?: boolean }) {
   if (release.cover_url) {
     // eslint-disable-next-line @next/next/no-img-element
